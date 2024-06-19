@@ -28,22 +28,22 @@ El objetivo de este ahorcado cooperativo, es combinar la destreza de adivinanza 
 
 ## Historias de Usuario
 
-# Registro y Autenticación
+### Registro y Autenticación
 
 * Como usuario, quiero poder iniciar sesión en la plataforma del juego utilizando mis credenciales.
 
-# Crear y Unirse a Partidas
+### Crear y Unirse a Partidas
 
 * Como jugador, quiero poder crear una nueva sala de juego para comenzar una partida.
 * Como jugador, quiero poder unirme a una sala existente para jugar con otros jugadores.
 
-# Desarrollo de Partidas
+### Desarrollo de Partidas
 
 * Como jugador, quiero recibir una palabra al azar para adivinar durante la partida.
 * Como jugador, quiero poder enviar mis suposiciones de letras durante mi turno.
 * Como jugador, quiero ver el estado del ahorcado y las letras adivinadas por mí y por mis oponentes.
 
-# Finalización de Partidas
+### Finalización de Partidas
 
 * Como jugador, quiero que la partida termine cuando adivine la palabra correctamente o se complete el ahorcado.
 * Como jugador, quiero ver el resultado de la partida al final, incluyendo mi puntuación y la de mis oponentes.
