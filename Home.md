@@ -23,5 +23,28 @@ El objetivo de este ahorcado cooperativo, es combinar la destreza de adivinanza 
 * HTML/CSS: Para estructurar y diseñar la interfaz de usuario.
 * JavaScript: Para la lógica del cliente y la interactividad.
 * MongoDB: Una base de datos NoSQL flexible y escalable, ideal para almacenar datos de usuarios y partidas en tiempo real.
-* Maven gestiona y construye cualquier componente Java.
-* Azure aloja la aplicación, maneja bases de datos y proporciona servicios en tiempo real, autenticación, monitoreo y CI/CD, garantizando un desarrollo y despliegue eficiente y seguro.
+* Maven: gestiona y construye cualquier componente Java.
+* Azure: aloja la aplicación, maneja bases de datos y proporciona servicios en tiempo real, autenticación, monitoreo y CI/CD, garantizando un desarrollo y despliegue eficiente y seguro.
+
+## Historias de Usuario
+
+# Registro y Autenticación
+
+* Como usuario, quiero poder iniciar sesión en la plataforma del juego utilizando mis credenciales.
+
+# Crear y Unirse a Partidas
+
+* Como jugador, quiero poder crear una nueva sala de juego para comenzar una partida.
+* Como jugador, quiero poder unirme a una sala existente para jugar con otros jugadores.
+
+# Desarrollo de Partidas
+
+* Como jugador, quiero recibir una palabra al azar para adivinar durante la partida.
+* Como jugador, quiero poder enviar mis suposiciones de letras durante mi turno.
+* Como jugador, quiero ver el estado del ahorcado y las letras adivinadas por mí y por mis oponentes.
+
+# Finalización de Partidas
+
+* Como jugador, quiero que la partida termine cuando adivine la palabra correctamente o se complete el ahorcado.
+* Como jugador, quiero ver el resultado de la partida al final, incluyendo mi puntuación y la de mis oponentes.
+
