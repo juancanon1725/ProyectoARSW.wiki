@@ -1,0 +1,27 @@
+# Ahorcado
+
+![](https://cdn-icons-png.flaticon.com/512/6168/6168659.png)
+
+## Autor
+
+Juan Pablo Poveda Cañon
+
+## Resumen
+
+La principal meta de el juego de ahorcado como juego competitivo en tiempo real donde varios jugadores pueden jugar, es adivinar la palabra oculta antes que los demás participantes. Cada jugador toma turnos para adivinar letras y resolver la palabra completa lo más rápido posible. La mecánica se basa en el clásico juego de ahorcado, pero adaptado a un entorno multijugador en línea, donde:
+
+Velocidad y Precisión: Los jugadores deben ser rápidos y precisos en sus suposiciones para ganar puntos y adelantarse a sus oponentes.
+Interacción en Tiempo Real: Los jugadores interactúan en tiempo real, haciendo que la experiencia sea dinámica y competitiva.
+Puntuación: A menudo,  se otorgan puntos por adivinar letras correctas y palabras completas. El jugador con la mayor puntuación al final de las rondas gana.
+
+## Descripción
+
+El objetivo de este ahorcado cooperativo, es combinar la destreza de adivinanza con la rapidez de respuesta en un entorno competitivo y en tiempo real.
+
+### Tecnologías
+
+* HTML/CSS: Para estructurar y diseñar la interfaz de usuario.
+* JavaScript: Para la lógica del cliente y la interactividad.
+* MongoDB: Una base de datos NoSQL flexible y escalable, ideal para almacenar datos de usuarios y partidas en tiempo real.
+* Maven gestiona y construye cualquier componente Java.
+* Azure aloja la aplicación, maneja bases de datos y proporciona servicios en tiempo real, autenticación, monitoreo y CI/CD, garantizando un desarrollo y despliegue eficiente y seguro.
