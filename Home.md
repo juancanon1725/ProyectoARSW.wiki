@@ -16,6 +16,10 @@ Puntuación: A menudo,  se otorgan puntos por adivinar letras correctas y palabr
 
 ## Descripción
 
+**Orígenes del juego:** El ahorcado es un juego de palabras tradicional que se remonta a décadas atrás. Originalmente jugado de manera individual, implica adivinar una palabra oculta letra por letra antes de completar un dibujo de un ahorcado.
+
+**Adaptación competitiva:** Con el avance de la tecnología y la popularización de los juegos en línea, el ahorcado ha evolucionado para permitir competiciones en tiempo real entre múltiples jugadores. Esta adaptación ha revitalizado el interés en el juego, proporcionando una plataforma para desafiar a amigos, familiares o desconocidos.
+
 El objetivo de este ahorcado cooperativo, es combinar la destreza de adivinanza con la rapidez de respuesta en un entorno competitivo y en tiempo real.
 
 ### Tecnologías
