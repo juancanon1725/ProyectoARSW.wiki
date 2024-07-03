@@ -23,3 +23,11 @@ La meta principal de un juego de Brick Breaker multijugador es romper tantos lad
 * MongoDB: Una base de datos NoSQL flexible y escalable, ideal para almacenar datos de usuarios y partidas en tiempo real.
 * Maven: gestiona y construye cualquier componente Java.
 * Azure: aloja la aplicación, maneja bases de datos y proporciona servicios en tiempo real, autenticación, monitoreo y CI/CD, garantizando un desarrollo y despliegue eficiente y seguro.
+
+### Historias de Usuario
+
+- Como jugador competitivo, quiero un sistema de clasificación y emparejamiento justo para enfrentarme a jugadores de mi mismo nivel de habilidad.
+
+- Como un jugador, quiero ver mi puntuación y la de mis oponentes en tiempo real para saber quién va ganando durante la partida.
+
+- Como un jugador, quiero ver los resultados finales al terminar la partida para conocer mi posición y recompensas según mi desempeño.
