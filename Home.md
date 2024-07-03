@@ -6,6 +6,8 @@ Juan Pablo Poveda Cañon
 
 ## Resumen
 
+![fb28b1c4f6fd6d509a90ca8d7eab5dd1_icon](https://github.com/juancanon1725/ProyectoARSW/assets/98672541/89558996-fa16-42e8-9dec-3906bacebaf4)
+
 La meta principal de un juego de Brick Breaker multijugador es romper tantos ladrillos como sea posible mientras compites contra otros jugadores. Los objetivos específicos pueden variar según la versión del juego, pero en general incluyen:
 
 - Romper Ladrillos: Utilizar la pelota para romper la mayor cantidad de ladrillos en tu lado del tablero.
